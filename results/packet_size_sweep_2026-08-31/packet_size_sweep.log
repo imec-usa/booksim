@@ -1,0 +1,31 @@
+packet_size=1
+booksim_exit_status=255
+config_copy=results/packet_size_sweep_2026-08-31/runs/packet_size_1/config.txt
+log=/tmp/tmp.AxbbHlOL6B/run_1.log
+packet_size=2
+booksim_exit_status=255
+config_copy=results/packet_size_sweep_2026-08-31/runs/packet_size_2/config.txt
+log=/tmp/tmp.AxbbHlOL6B/run_2.log
+packet_size=4
+booksim_exit_status=255
+config_copy=results/packet_size_sweep_2026-08-31/runs/packet_size_4/config.txt
+log=/tmp/tmp.AxbbHlOL6B/run_4.log
+packet_size=8
+booksim_exit_status=255
+config_copy=results/packet_size_sweep_2026-08-31/runs/packet_size_8/config.txt
+log=/tmp/tmp.AxbbHlOL6B/run_8.log
+packet_size=16
+booksim_exit_status=255
+config_copy=results/packet_size_sweep_2026-08-31/runs/packet_size_16/config.txt
+log=/tmp/tmp.AxbbHlOL6B/run_16.log
+packet_size=32
+booksim_exit_status=0
+config_copy=results/packet_size_sweep_2026-08-31/runs/packet_size_32/config.txt
+log=/tmp/tmp.AxbbHlOL6B/run_32.log
+packet_size=64
+booksim_exit_status=0
+config_copy=results/packet_size_sweep_2026-08-31/runs/packet_size_64/config.txt
+log=/tmp/tmp.AxbbHlOL6B/run_64.log
+Wrote results/packet_size_sweep_2026-08-31/packet_size_bandwidth_summary.csv
+Run log: results/packet_size_sweep_2026-08-31/packet_size_sweep.log
+To plot: python3 plots/plot_bandwidth_vs_packet_size.py

@@ -1,0 +1,6 @@
+Wrote packet_size_bandwidth_summary.csv
+Run log: packet_size_sweep.log
+To plot: python3 plots/plot_bandwidth_vs_packet_size.py
+Wrote packet_size_bandwidth_summary.csv
+Run log: packet_size_sweep.log
+To plot: python3 plots/plot_bandwidth_vs_packet_size.py

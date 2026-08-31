@@ -1,0 +1,9 @@
+Parameter	Value
+Topology	8×8 2D Mesh (64 nodes)
+Routing	Dimension-Ordered Routing (DOR)
+Virtual Channels	8 VCs/port, 8 flits/buffer
+Allocators	iSLIP (VC & Switch)
+Frequency	30 GHz
+Channel Width	32 bits
+Traffic Pattern	Transpose (20 flits/packet)
+Injection Rate	0.005 packets/cycle/node
